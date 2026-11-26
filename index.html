@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Find the matching color to grow a flower."><title>Piku’s Rainbow Garden</title><link rel="stylesheet" href="style.css"></head>
+<body class="garden" style="--sky:#d8f8bb;--ink:#8050bc"><main>
+<header><h1>Piku’s Rainbow Garden</h1><button id="sound" class="tool" aria-pressed="false">🔇 Sound</button></header>
+<p class="intro">Find the matching color to grow a flower.</p>
+<section class="world" aria-label="Game scene"><div class="scenery" aria-hidden="true"></div><div id="mascot" aria-hidden="true">🐼</div><div id="collection" aria-label="Discoveries"></div></section>
+<section class="play" aria-label="Game controls"><div class="prompt"><span id="target" aria-hidden="true"></span><strong id="instruction" aria-live="polite"></strong></div><div id="board"></div><div class="actions"><button id="again" class="tool">Play again</button><p id="status" role="status"></p></div></section>
+<footer><a href="https://github.com/mrprashantkedar/piku-rainbow-garden/blob/main/RESEARCH.md">Research and design notes</a></footer></main><script src="game.js" defer></script></body></html>
